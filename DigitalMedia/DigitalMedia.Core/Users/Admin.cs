@@ -13,22 +13,22 @@ public class Admin : IUser
 
     }
 
-    public void View()
+    public void View() //has to return a user which is choosen by the admin
     {
         
     }
 
-    public void Create()
+    public void Create() //has to create a new user 
     {
         
     }
 
-    public void Delete()
+    public void Delete() //delete users and media
     {
         
     }
 
-    public void UpdateInfo()
+    public void UpdateInfo() //update user information
     {
         
     }
