@@ -312,4 +312,15 @@ secrets.json
 *.mdf
 *.ldf
 *.db
+
+# DigitalMedia.Console.Assembly build output
+[Dd]ebug/
+[Rr]elease/
+DigitalMedia.Console.Assembly/bin/
+DigitalMedia.Console.Assembly/obj/
+
+# Compiled binaries (if output lives elsewhere)
+DigitalMedia.Console.Assembly.dll
+DigitalMedia.Console.Assembly.pdb
+DigitalMedia.Console.Assembly.exe
 ```
